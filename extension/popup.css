@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; }
+body { width: 280px; margin: 16px; font: 14px/1.4 system-ui, sans-serif; }
+h1 { margin: 0 0 4px; font-size: 16px; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding: 0; list-style: none; }
+li { padding: 8px 0; border-top: 1px solid light-dark(#ddd, #444); }
+#status { font-weight: 600; }
+#status.open { color: light-dark(#1a7f37, #4ac26b); }
+#time { font-size: 12px; color: light-dark(#595959, #aaa); }
+.buttons { display: flex; gap: 8px; }
+button { flex: 1; padding: 6px; font: inherit; }

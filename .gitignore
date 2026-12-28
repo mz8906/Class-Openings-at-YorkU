@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Class Openings: logins, cookies, local state
+.env.*
+cookie.txt
+cookies.txt
+*.cookie
+*.har
+state.json
+monitor.log
+
+# Extension signing key and packages
+*.pem
+*.crx
+
+# Personal notes and macOS files
+notes.txt
+.DS_Store
